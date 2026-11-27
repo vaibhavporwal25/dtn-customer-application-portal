@@ -5,7 +5,7 @@ A full-stack, secure, mobile-first web application designed to digitize DTN Indi
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This application serves as an independent, standalone demonstration portal for Digital Telco Network India Pvt. Ltd. It faithfully implements:
 1. **The Visual Identity & Branding** from the existing DTN India website (Deep Teal `#0E272B`, DTN Gold `#E59836`, Crimson Red `#D92626`, clean responsive typography, and official helpline `9810114338`).
@@ -15,7 +15,7 @@ This application serves as an independent, standalone demonstration portal for D
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -28,7 +28,7 @@ This application serves as an independent, standalone demonstration portal for D
 
 ---
 
-## 📂 Project Directory Structure
+##  Project Directory Structure
 
 ```
 d:\DTN application form/
@@ -82,7 +82,7 @@ d:\DTN application form/
 
 ---
 
-## 🚀 Quick Start Guide
+##  Quick Start Guide
 
 ### 1. Prerequisites
 - Node.js (v20+ recommended) and npm.
@@ -129,7 +129,7 @@ Access at: **`http://localhost:5000`**
 
 ---
 
-## 🔑 Accessing the Portals
+##  Accessing the Portals
 
 | Portal | URL | Credentials / Notes |
 |---|---|---|
@@ -139,7 +139,7 @@ Access at: **`http://localhost:5000`**
 
 ---
 
-## 📋 Customer Workflow Walkthrough
+##  Customer Workflow Walkthrough
 
 1. **Step 1: Applicant Details** (References 1, 2, 3, 4, 8, 12, 14)
    - Select Applicant Category: *Residential* (reveals Owner/Tenant) or Organization (*SME, Corporate, Wholesale, NGO, Educational, Government* which reveals Organization Name and Authorized Representative).
@@ -166,7 +166,7 @@ Access at: **`http://localhost:5000`**
 
 ---
 
-## 📊 Administrator Dashboard & Excel Export
+##  Administrator Dashboard & Excel Export
 
 1. Log in at the Administrator Portal using your configured administrator credentials.
 2. View real-time metric cards (Total Applications, Submitted, Under Review, Approved, Paid, Pending/Failed).
@@ -185,7 +185,7 @@ Access at: **`http://localhost:5000`**
 
 ---
 
-## 🛡️ Security & Privacy Implementation
+##  Security & Privacy Implementation
 
 - **No Public Document Exposure**: Uploaded identity and address documents are stored in `server/uploads/` with randomized UUID filenames outside the web root. Files are served strictly via authenticated streaming endpoints.
 - **Magic-Byte Content Validation**: Uploads are inspected for binary signatures (`FF D8 FF` for JPG, `89 50 4E 47` for PNG, `%PDF-` for PDF), rejecting disguised executables even if given a safe extension.
@@ -196,7 +196,7 @@ Access at: **`http://localhost:5000`**
 
 ---
 
-## 💳 Integrating a Production Payment Gateway Later
+##  Integrating a Production Payment Gateway Later
 
 To migrate from the simulated payment gateway to an official Indian provider (e.g., **Razorpay**, **Cashfree**, or **PayU**):
 
@@ -212,7 +212,7 @@ To migrate from the simulated payment gateway to an official Indian provider (e.
 
 ---
 
-## 🧪 Automated Verification Test Suite
+##  Automated Verification Test Suite
 
 To run the complete 9-point end-to-end automated verification suite:
 ```bash
@@ -235,7 +235,7 @@ cd ..
 
 ---
 
-## 🔐 Administrator Account Security & Password Rotation
+##  Administrator Account Security & Password Rotation
 
 Administrator accounts are never created with hardcoded public credentials. The credentials are managed securely via environment variables:
 
@@ -255,7 +255,7 @@ Administrator accounts are never created with hardcoded public credentials. The 
 
 ---
 
-## 💾 Production Database & Storage Persistence Architecture
+##  Production Database & Storage Persistence Architecture
 
 ### Current Demonstration Architecture:
 - **Database**: SQLite via `sql.js` saved to `server/data/dtn_application_portal.db`.
@@ -269,8 +269,12 @@ Render's free tier web services operate on an **ephemeral container filesystem**
 2. **Persistent Document Storage**: Store uploaded customer identity and address documents in a private cloud object storage bucket (e.g. AWS S3, Cloudflare R2, or Google Cloud Storage) with signed URL access, rather than ephemeral local disk.
 
 ---
+## Direct Public Access Free Link
+This project has been connected to netlify.com for a fully operational access link.
+Free access link: https://dtn-india-apply.netlify.app/ 
 
-## ⚖️ DTN India Review & Production Checklist
+
+##  DTN India Review & Production Checklist
 
 Before deploying this portal into official production on DTN India's infrastructure, DTN India management should:
 1. **Approve Official Plans & Tariffs**: Replace sample demonstration rates in `server/src/scripts/seed.ts` with officially approved commercial packages and GST rules.
